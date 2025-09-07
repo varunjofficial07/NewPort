@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/fevicon.png" type="">
+
+  <title> New Port Shipping </title>
+
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+  <!-- font awesome style -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+  <style>
+    .parent {
+      position: relative;
+      overflow: hidden;
+      /* Ensure the child image doesn't overflow the parent */
+    }
+
+    .image {
+      transition: transform 0.3s ease;
+    }
+
+    .parent:hover .image {
+      transform: scale(1.1) rotate(3deg);
+      /* Adjust the scale and rotation values as desired */
+    }
+
+    section .animate {
+      transition: 0.7s
+    }
+
+    .sec-1 .animate {
+      transform: scale(0.8);
+      opacity: 0.5;
+    }
+
+    .sec-1.show-animate .animate {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .activity_section {
+      padding: 60px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      background: whitesmoke;
+    }
+
+    .activity_section img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .details {
+      display: flex;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .detailsinfo {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .detailsinfo h5 {
+      font-weight: 600;
+      color: rgb(71, 71, 71);
+    }
+
+    .detailsinfo p {
+      color: grey;
+    }
+
+    .hide {
+      display: none;
+    }
+
+    .hide2 {
+      display: flex;
+    }
+
+    .readmore {
+      padding: 10px;
+      border-radius: 10px;
+      background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    @media screen and (max-width: 800px) {
+      .activity_section {
+        flex-direction: column;
+        gap: 40px;
+        padding: 20px 10px;
+        align-items: start;
+      }
+
+
+    }
+
+    @media screen and (max-width: 1000px) {
+      .mobile {
+        padding-bottom: 40px;
+      }
+
+      .hide2 {
+        display: none;
+      }
+
+      .how {
+        flex-direction: column;
+        gap: 70px;
+      }
+
+      .howdo p {
+        margin-bottom: 80px;
+      }
+
+      .hide {
+        display: flex;
+      }
+
+      .newsection {
+        flex-direction: column;
+        /* align-items: center; */
+        width: 100% !important;
+        justify-content: space-between;
+        height: fit-content !important;
+        overflow-x: hidden !important;
+
+      }
+
+      .background {
+        width: 100% !important;
+        height: 100vh !important;
+        overflow-x: hidden !important;
+        padding-bottom: 0px !important;
+        background: linear-gradient(to top, whitesmoke, whitesmoke) !important;
+
+      }
+
+      .image2 {
+        width: 100% !important;
+        height: 80% !important;
+      }
+
+      .image3 {
+        top: 45% !important;
+        left: 56% !important;
+      }
+
+      .clipath {
+        top: 58% !important;
+        left: 35% !important;
+        border-radius: 0 0 20px 20px;
+      }
+
+      .whoweare {
+        width: 100vw !important;
+        gap: 10px !important;
+        padding: 20px 15px !important;
+        padding-bottom: 60px !important;
+        text-align: center;
+      }
+
+      .abouttop {
+        width: 90% !important;
+        align-self: center !important;
+      }
+
+      .whoweare h2 {
+        font-size: 1.7rem !important;
+      }
+
+      .thingswedo {
+        flex-direction: column;
+        text-align: left !important;
+      }
+
+      .aboutdown {
+        flex-direction: column;
+      }
+
+      .contactdiv {
+        width: 200px;
+        margin-left: 10px;
+      }
+
+      .contactdiv2 {
+        margin-top: 30px;
+        width: 220px;
+      }
+
+      .howdiv {
+        gap: 70px !important;
+        padding: 10px !important;
+      }
+
+      .grid-container {
+        grid-template-columns: repeat(1, 1fr) !important;
+
+      }
+
+      .grid-item {
+        height: fit-content !important;
+
+      }
+
+      .grid-inner {
+        flex-direction: column !important;
+      }
+
+      .aboutpremium {
+        color: white;
+        padding: 3px 10px;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 30px;
+        background: rgb(255, 114, 65);
+        width: fit-content;
+      }
+
+      .premiumtop h2 {
+        font-size: 1.6rem !important;
+      }
+
+      .premiumtop {
+        text-align: center !important;
+      }
+
+      .assurance {
+        height: 80vh !important;
+        padding: 20px !important;
+      }
+
+      .assurecontainer {
+        height: 87% !important;
+      }
+
+      .assureinner {
+        height: 97% !important;
+        flex-direction: column;
+        justify-content: normal !important;
+        padding: 30px !important;
+      }
+
+      .assuretext {
+        align-items: center;
+        width: 100% !important;
+        height: 80% !important;
+        gap: 20px !important;
+      }
+
+      .assuretext h2 {
+        font-size: 2rem !important;
+        font-weight: bold;
+      }
+
+      .smile {
+        height: 150px;
+        width: 120px;
+        top: 83% !important;
+        left: 83% !important;
+        z-index: 10;
+      }
+
+      .contactdiv3 {
+        z-index: 20;
+        height: 60px !important;
+      }
+    }
+
+    .how {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 80px;
+      gap: 75px;
+      flex-wrap: wrap;
+      background-color: #344d77;
+      color: white;
+    }
+
+    .howdiv {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 80px;
+      gap: 75px;
+      flex-wrap: wrap;
+      background-color: #344d77;
+      color: white;
+    }
+
+    .abouttop2 {
+      color: #344d77;
+      font-weight: bold;
+      padding: 3px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      background: whitesmoke;
+      width: 200px;
+    }
+
+    .howdo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .howdo h2 {
+      font-size: 20px;
+      font-weight: 900;
+    }
+
+    .howdo img {
+      width: 70px;
+      height: 70px;
+      padding-bottom: 10px;
+    }
+
+    .background {
+      background: linear-gradient(to right, rgba(220, 220, 220, 0.7), whitesmoke);
+      height: 100%;
+      width: 50vw;
+      padding: 20px;
+      padding-bottom: 60px;
+    }
+
+    .newsection {
+      width: 100%;
+      height: 100vh;
+      display: flex;
+
+    }
+
+    .imagebox {
+      display: flex;
+      height: 100%;
+      width: 100%;
+      position: relative;
+    }
+
+    .image2 {
+      border-radius: 10px;
+      border: 10px solid white;
+      width: 70%;
+    }
+
+    .image3 {
+      position: absolute;
+      top: 50%;
+      left: 65%;
+      /* width: 100px;
+      height: 200px; */
+      transform: translate(-50%, -50%);
+      border-radius: 10px;
+      border: 10px solid white;
+    }
+
+    .clipath {
+      /* clip-path: polygon(0 0, 100% 0, 60% 85%, 47% 85%); */
+      background-color: rgb(255, 114, 65);
+      width: 170px;
+      height: 155px;
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      top: 78.6%;
+      left: 51%;
+      color: white;
+      border-radius: 0 0 20px 20px;
+    }
+
+    .whoweare {
+      display: flex;
+      flex-direction: column;
+      width: 50vw;
+      padding: 80px 10px;
+      background: linear-gradient(to right, whitesmoke, white);
+
+    }
+
+    .abouttop {
+      color: white;
+      padding: 3px 10px;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      background: rgb(255, 114, 65);
+      width: 40%;
+    }
+
+    .whoweare h2 {
+      color: #344d77;
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .whowearep {
+      color: grey;
+      font-size: 1.2rem;
+    }
+
+    .thingswedo {
+      display: flex;
+      padding: 20px 10px;
+      border-left: 7px solid rgb(255, 114, 65);
+      background: white;
+    }
+
+    .thingswedo li {
+      font-weight: bold;
+      color: #344d77;
+    }
+
+    .emoji-list {
+      list-style-type: none;
+
+      padding-left: 20px;
+
+
+    }
+
+    .emoji-list li::before {
+      content: "✔️";
+      color: black;
+      padding-right: 5px;
+      /* Emoji for each list item */
+    }
+
+    .aboutdown {
+      display: flex;
+      gap: 10px;
+      padding-top: 20px;
+    }
+
+    .contactdiv {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1px 10px;
+      gap: 20px;
+      background: #344d77;
+      border-radius: 10px;
+      height: 55px;
+      color: white;
+      cursor: pointer;
+      width: 180px;
+      font-weight: bold;
+    }
+
+    .contactdiv:hover {
+      color: white;
+      background: rgb(255, 114, 65);
+    }
+
+    .contactdiv img {
+      width: 35px;
+      height: 35px;
+      background: white;
+      padding: 5px;
+      border-radius: 10px;
+    }
+
+    .contactdiv2 {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1px 10px;
+      gap: 20px;
+      height: 50px;
+      background: transparent;
+      border-radius: 10px;
+      color: #344d77;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .contactdiv2:hover {
+      background: transparent;
+
+    }
+
+    .contactdiv2 img {
+      width: 65px;
+      height: 65px;
+      background: rgb(243, 236, 234);
+      ;
+      padding: 20px;
+      border-radius: 50%;
+    }
+
+    .question-container {
+      display: flex;
+      flex-direction: column;
+      gap: 0px !important;
+
+    }
+
+    .premium {
+      display: flex;
+      width: 100vw;
+      min-height: 100vh;
+      flex-direction: column;
+      gap: 40px;
+      max-height: auto;
+      background: linear-gradient(to right, whitesmoke, white);
+      padding: 80px 20px;
+    }
+
+    .premiumtop {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .premiumdesc {
+      color: gray;
+    }
+
+    .premiumtop h2 {
+      color: #344d77;
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      /* Two columns */
+      grid-gap: 25px;
+      /* Gap between grid items */
+    }
+
+    .grid-item {
+      background-color: white;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      border-radius: 20px 0px 20px 0px;
+      border-bottom: 5px solid lightblue;
+      height: 210px;
+      padding: 20px 35px;
+      box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+      transition: 300ms;
+    }
+
+    .grid-item:hover {
+      border-bottom: 5px solid rgb(255, 114, 65);
+      cursor: pointer;
+    }
+
+    .grid-inner {
+      display: flex;
+      gap: 15px;
+    }
+
+    .grid-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .gridp1 {
+      color: #344d77;
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    .gridp2 {
+      color: gray;
+      font-weight: 400;
+      font-size: 1.2rem;
+    }
+
+    .grid-inner img {
+      height: 80px;
+      width: 80px;
+      border-radius: 50%;
+      padding: 20px;
+      background-color: rgba(173, 216, 230, 0.5);
+      border: 1px dashed darkblue;
+    }
+
+    .aboutpremium {
+      color: white;
+      padding: 3px 10px;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 30px;
+      background: rgb(255, 114, 65);
+      width: fit-content;
+    }
+
+    .assurance {
+      width: 100%;
+      height: 50vh;
+      padding: 20px 40px;
+      background-color: white;
+      /* height: 300px; */
+    }
+
+    .assurecontainer {
+      display: flex;
+      width: 100%;
+      background: rgb(255, 114, 65);
+      border-radius: 20px;
+      height: 250px;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .assureinner {
+      width: 98%;
+      height: 230px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border: 1px dashed white;
+      padding: 10px 40px;
+    }
+
+    .assuretext {
+      display: flex;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      width: 50%;
+    }
+
+    .assuretext h2 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+
+    .assuretext p {
+      font-weight: 400;
+      font-size: 1.2rem;
+    }
+
+    .smile {
+      position: absolute;
+      top: 23%;
+      left: 64%;
+      transform: translate(-50%, -50%);
+
+    }
+
+    .contactdiv3 {
+      background: white;
+      color: #344d77;
+      font-size: 1rem;
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px;
+      gap: 20px;
+      height: 50px;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0px 2px 10px 2px rgba(255, 255, 255, 0.5);
+    }
+
+    .contactdiv3 img {
+      width: 35px;
+      height: 35px;
+      padding: 5px;
+      background: rgba(173, 216, 230, 0.5);
+      border-radius: 50%;
+    }
+  </style>
+  <div id="google_translate_element" style="padding: 10px 30px;   background-color: #344d77;"></div>
+
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="hero_bg_box">
+      <img src="images/slider-bg.jpg" alt="">
+    </div>
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="header_top">
+        <div class="container-fluid ">
+          <div class="header_top_content">
+            <a class="navbar-brand d-none d-lg-flex" href="index.html">
+              <span>
+                New Port Shipping
+              </span>
+            </a>
+            <div class="contact_nav">
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  +01 123455678990
+                </span>
+              </a>
+              <a href="">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>
+                  demo@gmail.com
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="header_bottom">
+        <div class="container-fluid">
+          <nav class="navbar navbar-expand-lg custom_nav-container ">
+            <a class="navbar-brand d-flex d-lg-none" href="index.html">
+              <span>
+                New Port Shipping
+              </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class=""> </span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav  ">
+                <li class="nav-item ">
+                  <a class="nav-link" href="index.html">Home </a>
+                </li>
+                <li class="nav-item active">
+                  <a class="nav-link" href="service.html">Services <span class="sr-only">(current)</span> </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="about.html"> About</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+                <!-- <li class="nav-item">
+                  <a class="nav-link" href="#"> <i class="fa fa-user" aria-hidden="true"></i> Login</a>
+                </li> -->
+                <li style="padding: 5px 15px; background-color: rgb(255, 114, 65); color: white;">
+                  <a href="track.html" style="color: white;">
+                    Track
+                  </a>
+                </li>
+                <!-- <form class="form-inline">
+                  <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                  </button>
+                </form> -->
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- end header section -->
+  </div>
+
+  <!-- service section -->
+
+  <section class="service_section layout_padding sec-1 show-animate">
+    <div class="service_container">
+      <div class="container ">
+        <!-- <div class="heading_container">
+          <h2>
+            Our Services
+          </h2>
+          <p>
+            What are our Services
+          </p>
+        </div> -->
+        <div class="premiumtop">
+          <p class="aboutpremium" style="width: fit-content;">OUR SERVICES</p>
+          <h2>Wide Variety of Logistics Services</h2>
+          <p class="premiumdesc">Discover exceptional logistics solutions designed to elevate your business.
+          </p>
+        </div>
+        <div class="row">
+          <div class="col-md-6 col-lg-4 mx-auto animate " style="border-radius: 10px;">
+            <div class="box " style="border-radius: 10px;">
+              <div class="img-box parent">
+                <img src="images/s1.jpg" class="image" alt="" style="border-radius: 10px;">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Road Freight
+                </h5>
+                <p>
+                  Explore our efficient road transport solutions designed for reliability and timeliness.From seamless
+                  handling of local deliveries....
+                  <!-- to excellent interstate hauls, you can
+                  trust us to keep your goods moving smoothly, ensuring every mile of the journey is optimized for your
+                  business's success. -->
+                </p>
+                <a href="roadfreight.html" class="readmore">
+                  Read More
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-auto animate">
+            <div class="box " style="border-radius: 10px;">
+              <div class="img-box parent">
+                <img src="images/s2.jpg" class="image" alt="" style="border-radius: 10px;">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Air Freight
+                </h5>
+                <p>
+                  Experience the speed and efficiency of our air freight services. At New Port Shipping Logistics, we excel in
+                  delivering your....
+                  <!-- goods with precision and reliability, leveraging
+                  strategic partnerships and
+                  cutting-edge technology to ensure timely deliveries across the globe. Trust us to elevate your
+                  logistics experience with swift and secure air transport solutions -->
+                </p>
+                <a href="airfreight.html" class="readmore">
+                  Read More
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 mx-auto animate">
+            <div class="box " style="border-radius: 10px;">
+              <div class="img-box parent">
+                <img src="images/s3.jpg" class="image" alt="" style="border-radius: 10px;">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  Sea Freight
+                </h5>
+                <p>
+                  Explore our comprehensive sea freight services, delivering cost-effective and reliable transportation
+                  solutions for your....
+                  <!-- cargo. With global reach and meticulous
+                  planning, we navigate the seas to ensure
+                  timely and secure deliveries to ensure your business's success. -->
+                </p>
+                <a href="seafreight.html" class="readmore">
+                  Read More
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end service section -->
+
+
+  <!-- end service section -->
+
+
+  <!-- about section -->
+
+  <section class="premium">
+    <div class="premiumtop">
+      <p class="aboutpremium" style="width: fit-content;">OUR SERVICES</p>
+      <h2> Premium Services By New Port Shipping</h2>
+      <p class="premiumdesc">Discover exceptional premium logistics solutions designed to elevate your business. </p>
+    </div>
+    <div class="grid-container">
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/ship.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1">Expedited Shipping</p>
+            <p class="gridp2"> Guaranteed fast delivery for time-sensitive shipments, with priority handling and
+              dedicated resources to ensure prompt arrival.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/glove.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1">White-Glove Service</p>
+            <p class="gridp2"> Premium handling of delicate or high-value items, including special packaging,
+              temperature control, and personalized care throughout the shipping process.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/supply.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1"> Customized Supply Chain Solutions</p>
+            <p class="gridp2">Tailored logistics strategies designed to optimize efficiency, reduce costs, and enhance
+              overall supply chain performance based on specific client needs and industry requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/warehousing.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1">On-Demand Warehousing</p>
+            <p class="gridp2"> Flexible and scalable warehousing solutions with real-time inventory management, order
+              fulfillment, and distribution services available as needed, providing agility and responsiveness to
+              changing demands.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/track.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1">Advanced Tracking and Analytics</p>
+            <p class="gridp2">Robust tracking systems with real-time updates, detailed analytics, and predictive
+              modeling capabilities to provide actionable insights, optimize routes, and improve decision-making for
+              clients.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="grid-item">
+        <div class="grid-inner">
+          <img src="images/support.png" alt="oerd">
+          <div class="grid-text">
+            <p class="gridp1">Exclusive Customer Support</p>
+            <p class="gridp2">Dedicated account managers, 24/7 support, and personalized assistance for VIP clients,
+              offering a high level of responsiveness, proactive communication, and problem-solving expertise to ensure
+              a seamless logistics experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- end about section -->
+
+  <!-- info section -->
+
+  <section class="info_section layout_padding2">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 col-lg-3 info-col">
+          <div class="info_detail">
+            <h4>
+              New Port Shipping
+            </h4>
+            <p>
+              Delivering Excellence, Redefining Logistics.
+            </p>
+            <div class="info_social">
+              <a href="">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 info-col">
+          <div class="info_contact">
+            <h4>
+              Address
+            </h4>
+            <div class="contact_link_box">
+              <a href="">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <span>
+                  Location
+                </span>
+              </a>
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  Call +01 1234567890
+                </span>
+              </a>
+              <a href="">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>
+                  demo@gmail.com
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 info-col">
+          <div class="info_contact">
+            <h4>
+              Subscribe
+            </h4>
+            <form action="#">
+              <input type="text" placeholder="Enter email" />
+              <button type="submit">
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 info-col">
+          <div class="map_container">
+            <div class="map">
+              <div id="googleMap"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- end info section -->
+
+  <!-- footer section -->
+  <footer class="footer_section">
+    <div class="container">
+      <p>
+        &copy; <span id="displayYear"></span> All
+        <a href="https://html.design/">New Port Shipping</a>
+      </p>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+    </script>
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <!-- custom js -->
+  <script src="js/custom.js"></script>
+  <!-- Google Map -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
+  </script>
+  <!-- End Google Map -->
+  <script src="script.js"></script>
+  <!-- Google Translate -->
+  <div id="google_translate_element"></div>
+  <script type="text/javascript">
+    // Initialize Google Translate
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: 'en',
+          autoDisplay: false, // Disable automatic display of the widget
+          gaTrack: true, // Enable Google Analytics tracking
+          gaId: 'G-K5LWV6R4MT' // Replace 'YOUR-GA-ID' with your Google Analytics ID
+        },
+        'google_translate_element'
+      );
+    }
+
+    // Load Google Translate API dynamically
+    function loadGoogleTranslate() {
+      var script = document.createElement('script');
+      script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      script.type = 'text/javascript';
+      document.head.appendChild(script);
+    }
+
+    // Detect user's language and trigger translation
+    function detectUserLanguageAndTranslate() {
+      var userLanguage = navigator.language || navigator.userLanguage;
+      var supportedLanguages = ['af', 'sq', 'am', 'ar', 'hy', 'az', 'eu', 'be', 'bn', 'bs', 'bg', 'ca', 'ceb', 'ny', 'zh-CN', 'zh-TW',
+        'co', 'hr', 'cs', 'da', 'nl', 'en', 'eo', 'et', 'tl', 'fi', 'fr', 'fy', 'gl', 'ka', 'de', 'el', 'gu', 'ht',
+        'ha', 'haw', 'iw', 'hi', 'hmn', 'hu', 'is', 'ig', 'id', 'ga', 'it', 'ja', 'jw', 'kn', 'kk', 'km', 'rw', 'ko',
+        'ku', 'ky', 'lo', 'la', 'lv', 'lt', 'lb', 'mk', 'mg', 'ms', 'ml', 'mt', 'mi', 'mr', 'mn', 'my', 'ne', 'no',
+        'or', 'ps', 'fa', 'pl', 'pt', 'pa', 'ro', 'ru', 'sm', 'gd', 'sr', 'st', 'sn', 'sd', 'si', 'sk', 'sl', 'so',
+        'es', 'su', 'sw', 'sv', 'tg', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'ug', 'uz', 'vi', 'cy', 'xh', 'yi', 'yo',
+        'zu']; // Add more languages as needed
+      var userLanguageShort = userLanguage.split('-')[0];
+
+      if (supportedLanguages.includes(userLanguageShort)) {
+        loadGoogleTranslate(); // Load Google Translate API
+      }
+    }
+
+    // Call detectUserLanguageAndTranslate when the page loads
+    detectUserLanguageAndTranslate();
+  </script>
+  <!-- End Google Translate -->
+
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5LWV6R4MT"></script>
+  <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-K5LWV6R4MT'); </script>
+
+</body>
+
+</html>

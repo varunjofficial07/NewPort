@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- Basic -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- Site Metas -->
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <link rel="shortcut icon" href="images/fevicon.png" type="">
+
+    <title> New Port Shipping </title>
+
+
+    <!-- bootstrap core css -->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+    <!--owl slider stylesheet -->
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+
+    <!-- font awesome style -->
+    <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+    <!-- Custom styles for this template -->
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- responsive style -->
+    <link href="css/responsive.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <style>
+        .track {
+            display: flex;
+            width: 100%;
+            height: 60vh;
+            /* align-items: center; */
+            justify-content: center;
+            padding: 30px 80px;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .track h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            color: white;
+            padding-bottom: 20px;
+        }
+
+        .track p {
+            color: white;
+        }
+
+        .inputbox {
+            display: flex;
+            /* padding: 10px; */
+            height: 60px;
+            background: white;
+            width: 50%;
+            border-radius: 10px !important;
+        }
+
+        .show2 {
+            display: none;
+        }
+
+        .inputbox input {
+            border: none;
+            width: 100%;
+            color: black;
+            padding: 0px 10px;
+            /* padding: 10px; */
+        }
+
+        .inputbox input:focus {
+            outline: none;
+            border: 1px solid salmon;
+
+        }
+
+        .inputbox button {
+            background: rgb(255, 114, 65);
+            /* padding: 10px; */
+            color: white;
+            border: none;
+            width: 40%;
+
+        }
+
+        .inputbox button:hover {
+            background: rgb(248, 95, 44);
+        }
+
+        .inputbox button:focus {
+            outline: none;
+            border: none;
+        }
+
+        .info {
+            width: 100vw;
+            height: fit-content;
+            background: whitesmoke;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 10px;
+
+        }
+
+        .infocontainer {
+            width: 80%;
+            background-color: white;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            /* padding: 10px; */
+        }
+
+        .infotop {
+            background: #344d77;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .infobody {
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+        }
+
+        .infobodytop {
+            display: flex;
+            width: 100%;
+            align-items: center;
+            justify-content: space-between;
+            /* text-align: center; */
+            padding: 10px;
+        }
+
+        .comment {
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            align-self: center;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            margin-top: 30px;
+        }
+
+        .details {
+            display: flex;
+            flex-direction: column;
+            padding: 10px;
+        }
+
+        .info-columns {
+            display: flex;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .column ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .column li {
+            margin-bottom: 10px;
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 10px 10px;
+
+        }
+
+        p {
+            margin: 0;
+            display: inline-block;
+            width: 450px;
+
+        }
+
+        #map {
+            height: 350px;
+        }
+
+
+        @media screen and (max-width: 800px) {
+            .inputbox {
+                width: 100%;
+                height: auto;
+                flex-direction: column;
+                gap: 10px;
+
+            }
+
+            .inputbox .show {
+                display: none;
+            }
+
+            .inputbox input {
+                padding: 10px 5px;
+            }
+
+
+            .show2 {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 10px 0px;
+                background: rgb(255, 114, 65);
+                color: white;
+                border: none;
+
+            }
+
+            .show2:hover {
+                background: rgb(248, 95, 44);
+            }
+
+            .show2:focus {
+                outline: none;
+                border: none;
+            }
+
+
+            .track {
+                padding: 30px 10px;
+                margin: 0;
+                width: 90vw !important;
+                overflow-x: hidden !important;
+                justify-content: center;
+            }
+
+            .track p {
+                font-size: 14px;
+            }
+
+            .info {
+                width: 100% !important;
+                overflow-x: hidden !important;
+                justify-content: flex-start !important;
+            }
+
+            .infocontainer {
+                width: 100% !important;
+            }
+
+            .infobodytop {
+                width: 100% !important;
+                flex-direction: column;
+            }
+
+            .details {
+                width: 100% !important;
+            }
+
+            .info-columns {
+                width: 100% !important;
+            }
+
+            .column {
+                width: 100% !important;
+            }
+
+            .column ul {
+                width: 100% !important;
+            }
+
+            .column li {
+                width: 100% !important;
+                display: flex;
+            }
+        }
+    </style>
+    <div id="google_translate_element" style="padding: 10px 30px;   background-color: #344d77;"></div>
+
+</head>
+
+<body class="sub_page">
+
+    <div class="hero_area">
+        <div class="hero_bg_box">
+            <img src="images/slider-bg.jpg" alt="">
+        </div>
+        <!-- header section strats -->
+        <header class="header_section">
+            <div class="header_top">
+                <div class="container-fluid ">
+                    <div class="header_top_content">
+                        <a class="navbar-brand d-none d-lg-flex" href="index.html">
+                            <span>
+                                New Port Shipping
+                            </span>
+                        </a>
+                        <div class="contact_nav">
+                            <a href="">
+                                <i class="fa fa-phone" aria-hidden="true"></i>
+                                <span>
+                                    +01 123455678990
+                                </span>
+                            </a>
+                            <a href="">
+                                <i class="fa fa-envelope" aria-hidden="true"></i>
+                                <span>
+                                    demo@gmail.com
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="header_bottom">
+                <div class="container-fluid">
+                    <nav class="navbar navbar-expand-lg custom_nav-container ">
+                        <a class="navbar-brand d-flex d-lg-none" href="index.html">
+                            <span>
+                                New Port Shipping
+                            </span>
+                        </a>
+
+                        <button class="navbar-toggler" type="button" data-toggle="collapse"
+                            data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                            <span class=""> </span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav  ">
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="index.html">Home </a>
+                                </li>
+                                <li class="nav-item active">
+                                    <a class="nav-link" href="service.html">Services <span
+                                            class="sr-only">(current)</span> </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about.html"> About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="contact.html">Contact Us</a>
+                                </li>
+                                <li style="padding: 5px 15px; background-color: rgb(255, 114, 65); color: white;">
+                                    <a href="track.html" style="color: white;">
+                                        Track
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </header>
+        <!-- end header section -->
+        <section class="track">
+            <div class="inputbox">
+                <input type="text" placeholder="Your Tracking ID">
+                <button class="show">Track & Trace</button>
+            </div>
+            <button class="show2">Track & Trace</button>
+            <p>FOR ORDER STATUS INQUIRY</p>
+        </section>
+
+    </div>
+
+    <section class="info">
+        <div class="infocontainer">
+            <div class="infotop">PACKAGE TRACKER</div>
+            <div class="infobodytop">
+                <div style="display: flex; flex-direction: column; width: 100% !important;">
+                    <h2 style="font-weight: 500;"> 4e35w2ert</h2>
+                    <p style="color: gray;">Amsterdam to United states</p>
+                </div>
+
+                <div style="display: flex; flex-direction: column; width: 100% !important;">
+                    <h2>In Transit</h2>
+                    <p style="color: gray;">10:00PM</p>
+                    <p style="color: gray;">May 13th 2024</p>
+                </div>
+            </div>
+            <div class="comment">
+                <div class="infotop">COMMENT</div>
+                <p>10:00PM</p>
+                <p>May 13th 2024</p>
+            </div>
+
+            <div class="details">
+                <div class="infotop">
+                    <p>Details</p>
+                </div>
+                <div class="info-columns">
+                    <div class="column">
+                        <ul>
+                            <li>
+                                <p>Tracking Number:</p>
+                                <p>4e35w2ert</p>
+                            </li>
+                            <li>
+                                <p>Date:</p>
+                                <p>May 13th 2024</p>
+                            </li>
+                            <li>
+                                <p>Status:</p>
+                                <p>In transit</p>
+                            </li>
+                            <li>
+                                <p>Origin:</p>
+                                <p>Amsterdam</p>
+                            </li>
+                            <li>
+                                <p>Destination:</p>
+                                <p>United States</p>
+                            </li>
+                            <li>
+                                <p>Shipment type:</p>
+                                <p>Cargo</p>
+                            </li>
+
+                            <li>
+                                <p>Weight:</p>
+                                <p>300kg</p>
+                            </li>
+                            <li>
+                                <p>Shipper name:</p>
+                                <p>John Bolton</p>
+                            </li>
+                            <li>
+                                <p>Shipper address:</p>
+                                <p>13th 4thway Amsterdam</p>
+                            </li>
+                            <li>
+                                <p>Consignee name:</p>
+                                <p>RICHARD</p>
+                            </li>
+                            <li>
+                                <p>Address:</p>
+                                <p>13th 4thway Amsterdam</p>
+                            </li>
+                            <li>
+                                <p>Booking mode:</p>
+                                <p>Specify</p>
+                            </li>
+                            <li>
+                                <p>Consignee phone:</p>
+                                <p>+ 45 456 4564 456</p>
+                            </li>
+                            <li>
+                                <p>Expected Delivery Date:</p>
+                                <p>May 13th 2024</p>
+                            </li>
+                            <li>
+                                <p>Comment:</p>
+                                <p>To Sarah</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <div id="map"></div>
+
+    <!-- info section -->
+
+
+    <!-- end info section -->
+
+    <!-- footer section -->
+    <footer class="footer_section" style="overflow-x: hidden !important; display: flex; align-items: center;
+    justify-content: center; width: 100vw;">
+        <div class="container">
+            <p>
+                &copy; <span id="displayYear"></span> All
+                <a href="https://html.design/">New Port Shipping</a>
+            </p>
+        </div>
+    </footer>
+    <!-- footer section -->
+
+    <!-- jQery -->
+    <script src="js/jquery-3.4.1.min.js"></script>
+    <!-- popper js -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+        integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+        </script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.js"></script>
+    <!-- owl slider -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+    </script>
+    <!-- custom js -->
+    <script src="js/custom.js"></script>
+    <!-- Google Map -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
+    </script>
+    <!-- End Google Map -->
+
+    <script src="script.js"></script>
+
+    <!-- Google Translate -->
+    <div id="google_translate_element"></div>
+    <script type="text/javascript">
+        // Initialize Google Translate
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement(
+                {
+                    pageLanguage: 'en',
+                    autoDisplay: false, // Disable automatic display of the widget
+                    gaTrack: true, // Enable Google Analytics tracking
+                    gaId: 'G-K5LWV6R4MT' // Replace 'YOUR-GA-ID' with your Google Analytics ID
+                },
+                'google_translate_element'
+            );
+        }
+
+        // Load Google Translate API dynamically
+        function loadGoogleTranslate() {
+            var script = document.createElement('script');
+            script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+            script.type = 'text/javascript';
+            document.head.appendChild(script);
+        }
+
+        // Detect user's language and trigger translation
+        function detectUserLanguageAndTranslate() {
+            var userLanguage = navigator.language || navigator.userLanguage;
+            var supportedLanguages = ['af', 'sq', 'am', 'ar', 'hy', 'az', 'eu', 'be', 'bn', 'bs', 'bg', 'ca', 'ceb', 'ny', 'zh-CN', 'zh-TW',
+                'co', 'hr', 'cs', 'da', 'nl', 'en', 'eo', 'et', 'tl', 'fi', 'fr', 'fy', 'gl', 'ka', 'de', 'el', 'gu', 'ht',
+                'ha', 'haw', 'iw', 'hi', 'hmn', 'hu', 'is', 'ig', 'id', 'ga', 'it', 'ja', 'jw', 'kn', 'kk', 'km', 'rw', 'ko',
+                'ku', 'ky', 'lo', 'la', 'lv', 'lt', 'lb', 'mk', 'mg', 'ms', 'ml', 'mt', 'mi', 'mr', 'mn', 'my', 'ne', 'no',
+                'or', 'ps', 'fa', 'pl', 'pt', 'pa', 'ro', 'ru', 'sm', 'gd', 'sr', 'st', 'sn', 'sd', 'si', 'sk', 'sl', 'so',
+                'es', 'su', 'sw', 'sv', 'tg', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'ug', 'uz', 'vi', 'cy', 'xh', 'yi', 'yo',
+                'zu']; // Add more languages as needed
+            var userLanguageShort = userLanguage.split('-')[0];
+
+            if (supportedLanguages.includes(userLanguageShort)) {
+                loadGoogleTranslate(); // Load Google Translate API
+            }
+        }
+
+        // Call detectUserLanguageAndTranslate when the page loads
+        detectUserLanguageAndTranslate();
+    </script>
+    <!-- End Google Translate -->
+
+    <!-- leaftlet map -->
+    <script>
+        var map = L.map('map');
+        map.setView([6.3337, 5.6001], 15);
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19,
+            attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        }).addTo(map);
+
+        L.marker([6.3337, 5.6001]).addTo(map);
+        L.circle([6.3337, 5.6001]).addTo(map);
+    </script>
+    <!-- leaftlet map -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5LWV6R4MT"></script>
+    <script> window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-K5LWV6R4MT'); </script>
+
+
+</body>
+
+</html>
